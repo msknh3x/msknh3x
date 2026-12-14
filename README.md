@@ -63,10 +63,11 @@ and developing solutions that combine functionality, efficiency, and security.
 
 <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3FB950" alt="Python"/> <img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=3FB950" alt="C++"/>
 
-**SYSTEMS & DEVELOPMENT TOOLS**
+**SYSTEMS, NETWORKING & DEVELOPMENT TOOLS**
 
-<img src="https://img.shields.io/badge/Ubuntu-0D1117?style=flat-square&logo=ubuntu&logoColor=3FB950" alt="Ubuntu"/> <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=3FB950" alt="Linux"/> <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=3FB950" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=3FB950" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=3FB950" alt="VS Code"/> <img src="https://img.shields.io/badge/Antigravity-0D1117?style=flat-square&logo=rocket&logoColor=3FB950" alt="Antigravity"/>
+<img src="https://img.shields.io/badge/Ubuntu-0D1117?style=flat-square&logo=ubuntu&logoColor=3FB950" alt="Ubuntu"/> <img src="https://img.shields.io/badge/Debian-0D1117?style=flat-square&logo=debian&logoColor=3FB950" alt="Debian"/> <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=3FB950" alt="Linux"/> <img src="https://img.shields.io/badge/VMware-0D1117?style=flat-square&logo=vmware&logoColor=3FB950" alt="VMware"/> <img src="https://img.shields.io/badge/Packet_Tracer-0D1117?style=flat-square&logo=cisco&logoColor=3FB950" alt="Packet Tracer"/>
 
+<img src="https://img.shields.io/badge/Wireshark-0D1117?style=flat-square&logo=wireshark&logoColor=3FB950" alt="Wireshark"/> <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=3FB950" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=3FB950" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=3FB950" alt="VS Code"/> <img src="https://img.shields.io/badge/Antigravity-0D1117?style=flat-square&logo=rocket&logoColor=3FB950" alt="Antigravity"/>
 ---
 
 ## `CURRENT FOCUS`
